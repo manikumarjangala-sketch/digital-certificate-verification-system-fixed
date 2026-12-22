@@ -1,0 +1,6 @@
+{
+  "name": "Digital Certificate Verification System",
+  "description": "Generate, issue, manage, and verify academic and institutional certificates digitally using unique QR codes and PDF export.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
